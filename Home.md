@@ -40,4 +40,6 @@ LV2 plugins can be testes within a plugin host.
 For example using [Ardour](https://ardour.org/) can also be installed with `apt`.
 Another option is plugin host and patch bay [Carla](http://kxstudio.linuxaudio.org/Applications:Carla), here real time audio can be tested (works also under MacOs).
 
+## Installation of plugins
 
+`LV2-plugins` are folders/directories. They need to be installed in either `/usr/lib/lv2`, `/usr/local/lib/lv2` or a directory mentioned in the local `LV2_PATH` environment variable.
