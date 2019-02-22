@@ -1,0 +1,39 @@
+# Welcome to the lv2-plugins wiki!
+
+The purpose of this repository is to play with the creation of audio plugins for Linux audio productions,
+with focus on signal processing part.
+
+## Common audio plugin types for Linux are:
+
+* [LADSPA: Linux Audio Developer's Simple Plugin API.](https://en.wikipedia.org/wiki/LADSPA)
+* [LV2](http://lv2plug.in/)
+* [linux VST2.x](https://www.steinberg.net/en/home.html) now only VST3 SDK is there, but this is not supported by Linux hosts
+
+We will first focus on `LV2`, since it is the second version of LADSPA, from the homepage:
+`The "core" API of LV2, lv2.h, is essentially ladspa.h with extensibility hooks added. It is a simple C header with the basic methods typical to audio plugins.`
+
+## Some more important glossary for linux audio:
+
+* [ALSA](https://en.wikipedia.org/wiki/Advanced_Linux_Sound_Architecture):
+Advanced Linux Sound Architecture ([ALSA](https://en.wikipedia.org/wiki/Advanced_Linux_Sound_Architecture)) is a software framework and part of the Linux kernel that provides an application programming interface (API) for sound card device drivers. [https://en.wikipedia.org/wiki/Advanced_Linux_Sound_Architecture]
+* [JACK](http://jackaudio.org/):
+JACK Audio Connection Kit (or JACK; a recursive acronym) is a professional sound server daemon that provides real-time, low-latency connections for both audio and MIDI data between applications that use its API. [https://en.wikipedia.org/wiki/JACK_Audio_Connection_Kit]
+* [Pulse Audio](https://en.wikipedia.org/wiki/PulseAudio):
+PulseAudio is a network-capable sound server program distributed via the freedesktop.org project. 
+
+Usually we want to use `ALSA` with `JACK` and not `Pulse Audio` because it crashes with the low latency of `JACK`, however it is possible to have them running aside.
+
+## Frameworks options to implement plugins:
+
+* [LV2](http://lv2plug.in/) create only `LV2` plugins based on core library 
+* [DPF](https://github.com/DISTRHO/DPF) use `DPF` and convert to all type of plugins: `LDASP`, `LV2`, `VST`, `AU` (mac)
+
+We need to decide what to use, maybe for the first LV2 is simplest?
+
+## Test and running of plugins
+
+LV2 plugins can be testes within a plugin host.
+For example using [Ardour](https://ardour.org/) can also be installed with `apt`.
+Another option is plugin host and patch bay [Carla](http://kxstudio.linuxaudio.org/Applications:Carla), here real time audio can be tested (works also under MacOs).
+
+
