@@ -7,7 +7,7 @@ with focus on signal processing part.
 
 * [LADSPA: Linux Audio Developer's Simple Plugin API.](https://en.wikipedia.org/wiki/LADSPA)
 * [LV2](http://lv2plug.in/)
-* [linux VST2.x](https://www.steinberg.net/en/home.html) now only VST3 SDK is there, but this is not supported by Linux hosts
+* [linux VST2.x](https://www.steinberg.net/en/home.html) the `VST2-sdk` is included in the `VST3-sdk` download
 
 We will first focus on `LV2`, since it is the second version of LADSPA, from the homepage:
 `The "core" API of LV2, lv2.h, is essentially ladspa.h with extensibility hooks added. It is a simple C header with the basic methods typical to audio plugins.`
