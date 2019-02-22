@@ -43,3 +43,7 @@ Another option is plugin host and patch bay [Carla](http://kxstudio.linuxaudio.o
 ## Installation of plugins
 
 `LV2-plugins` are folders/directories. They need to be installed in either `/usr/lib/lv2`, `/usr/local/lib/lv2` or a directory mentioned in the local `LV2_PATH` environment variable.
+
+## Turtle language for LV2 manifest files
+ Static data is described separately in the human and machine friendly [Turtle](https://www.w3.org/TeamSubmission/turtle/) syntax.
+
