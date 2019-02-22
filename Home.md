@@ -29,6 +29,7 @@ Usually we want to use `ALSA` with `JACK` and not `Pulse Audio` because it crash
 * [DPF](https://github.com/DISTRHO/DPF) use `DPF` and convert to all type of plugins: `LDASP`, `LV2`, `VST`, `AU` (mac)
 
 We need to decide what to use, maybe for the first LV2 is simplest?
+There is also a conversion toolkit from LV2 to VST: https://github.com/x42/lv2vst
 
 ## Test and running of plugins
 
