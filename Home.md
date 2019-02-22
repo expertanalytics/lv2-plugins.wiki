@@ -27,6 +27,9 @@ Usually we want to use `ALSA` with `JACK` and not `Pulse Audio` because it crash
 
 * [LV2](http://lv2plug.in/) create only `LV2` plugins based on core library 
 * [DPF](https://github.com/DISTRHO/DPF) use `DPF` and convert to all type of plugins: `LDASP`, `LV2`, `VST`, `AU` (mac)
+and not C or C++:
+* [Faust](http://faust.grame.fr/) language using [faust-lv2](https://bitbucket.org/agraef/faust-lv2) for conversion
+* [D](https://dlang.org/) using [Dplug](https://github.com/AuburnSounds/Dplug) creating `LDASP`, `LV2`, `VST`, `AU` 
 
 We need to decide what to use, maybe for the first LV2 is simplest?
 There is also a conversion toolkit from LV2 to VST: https://github.com/x42/lv2vst
