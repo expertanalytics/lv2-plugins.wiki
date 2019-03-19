@@ -40,10 +40,12 @@ LV2 plugins can be testes within a plugin host.
 For example using [Ardour](https://ardour.org/) can also be installed with `apt`.
 Another option is plugin host and patch bay [Carla](http://kxstudio.linuxaudio.org/Applications:Carla), here real time audio can be tested (works also under MacOs).
 
+## LV2 plugin git
+http://lv2plug.in/git/cgit.cgi/lv2.git/about/
+
 ## Installation of plugins
 
 `LV2-plugins` are folders/directories. They need to be installed in either `/usr/lib/lv2`, `/usr/local/lib/lv2` or a directory mentioned in the local `LV2_PATH` environment variable.
 
 ## Turtle language for LV2 manifest files
  Static data is described separately in the human and machine friendly [Turtle](https://www.w3.org/TeamSubmission/turtle/) syntax.
-
