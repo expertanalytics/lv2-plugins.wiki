@@ -52,6 +52,11 @@ http://lv2plug.in/git/cgit.cgi/lv2.git/about/
 ## Turtle language for LV2 manifest files
  Static data is described separately in the human and machine friendly [Turtle](https://www.w3.org/TeamSubmission/turtle/) syntax.
 
+## validation of turtle files
+Since turtle files are not validated on build one should follow this guide:
+
+http://lv2plug.in/pages/validating-lv2-data.html
+
 ## testing lv2 plugins
 
 - Benchmark testing tool: https://github.com/moddevices/lv2bm
