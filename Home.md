@@ -40,7 +40,7 @@ LV2 plugins can be testes within a plugin host.
 For example using [Ardour](https://ardour.org/) can also be installed with `apt`.
 Another option is plugin host and patch bay [Carla](http://kxstudio.linuxaudio.org/Applications:Carla), here real time audio can be tested (works also under MacOs).
 
-plugins can also be started with command line host [jalv](https://drobilla.net/software/jalv)
+plugins can also be started with command line host [jalv](https://drobilla.net/software/jalv) which also offer a simple gui interpretation
 
 ## LV2 plugin git
 http://lv2plug.in/git/cgit.cgi/lv2.git/about/
