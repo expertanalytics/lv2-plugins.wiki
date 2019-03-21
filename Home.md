@@ -61,3 +61,21 @@ http://lv2plug.in/pages/validating-lv2-data.html
 
 - Benchmark testing tool: https://github.com/moddevices/lv2bm
 - Simple tester: https://carlh.net/plugins/torture.php
+
+## References to mathematics of audio effects namely Delay and Reverb
+
+answers of those have great info
+-  https://stackoverflow.com/questions/19340160/implementing-audio-delay-effects-unit
+- https://stackoverflow.com/questions/5318989/reverb-algorithm
+
+about delay lines etc
+- https://www.music.mcgill.ca/~gary/618/week1/delayline.html
+
+
+about reverb
+- http://www.earlevel.com/main/1997/01/19/a-bit-about-reverb/
+
+mathematics and background 
+- https://ccrma.stanford.edu/~jos/pasp/Time_Varying_Delay_Effects.html#19664
+
+
