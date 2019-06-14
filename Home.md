@@ -80,4 +80,9 @@ mathematics and background
 
 ### dB decibel and amplitude conversion
 
+amplitude is dependend on bit depth of the audio interface/ jack instance
+
+https://dsp.stackexchange.com/questions/48918/amplitude-ranges-for-different-bit-depths
+
+conversion functions:
 https://blog.demofox.org/2015/04/14/decibels-db-and-amplitude/
