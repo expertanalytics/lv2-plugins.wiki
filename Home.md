@@ -78,4 +78,6 @@ about reverb
 mathematics and background 
 - https://ccrma.stanford.edu/~jos/pasp/Time_Varying_Delay_Effects.html#19664
 
+### dB decibel and amplitude conversion
 
+https://blog.demofox.org/2015/04/14/decibels-db-and-amplitude/
