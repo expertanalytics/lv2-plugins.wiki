@@ -32,4 +32,13 @@ trigger the build
 python waf
 ```
 
+# Installation
+
+## on linux 
+LV2-plugins are folders/directories. They need to be installed in either /usr/lib/lv2, /usr/local/lib/lv2
+```
+sudo cp -r build/simple_delay.lv2/ /usr/local/lib/lv2
+```
+
+Now the plugin should be available in Ardour
 
