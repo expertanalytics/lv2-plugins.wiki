@@ -40,5 +40,14 @@ LV2-plugins are folders/directories. They need to be installed in either /usr/li
 sudo cp -r build/simple_delay.lv2/ /usr/local/lib/lv2
 ```
 
+# Check LV2_PATH
+```
+echo $LV2_PATH
+```
+if not set make sure to set it to at least
+```
+export LV2_PATH=/usr/lib/lv2:/usr/local/lib/lv2
+```
 Now the plugin should be available in Ardour
+if not uncheck hidden
 
