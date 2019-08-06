@@ -2,21 +2,12 @@ Here we use apt as package manager, this works also fine for other package manag
 
 Install requirements
 
-Install jack this will comes automatically when installing Ardour
-```
-apt install jackd2
-```
-
-Install Cadence to easy control jack and all applications running:
-
-https://kx.studio/Applications:Cadence
-
 The plugins can be loaded by a host, any DAW in linux will do:
 
 e.g
-Ardour
+Ardour. Installation of Ardour:
 ```
-apt get install ardour
+apt install ardour
 ```
 
 There is also a cmd tool called 
