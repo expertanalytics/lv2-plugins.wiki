@@ -86,3 +86,10 @@ https://dsp.stackexchange.com/questions/48918/amplitude-ranges-for-different-bit
 
 conversion functions:
 https://blog.demofox.org/2015/04/14/decibels-db-and-amplitude/
+
+### A good source to check are actual plugins implemented in ardour with open source code
+
+Especially turtle files
+
+https://github.com/Ardour/ardour/tree/ff03eeab04cac06315de078a639869258af49c0c/libs/plugins/a-delay.lv2
+
