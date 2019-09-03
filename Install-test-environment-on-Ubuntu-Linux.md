@@ -17,3 +17,8 @@ https://drobilla.net/software/jalv
 ```
 apt get install jalv
 ```
+
+Run the simple delay plugin:
+```
+jalv.gtk https://github.com/expertanalytics/lv2-plugins/tree/master/simple_delay
+```
