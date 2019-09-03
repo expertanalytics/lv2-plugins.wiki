@@ -22,3 +22,8 @@ Run the simple delay plugin:
 ```
 jalv.gtk https://github.com/expertanalytics/lv2-plugins/tree/master/simple_delay
 ```
+
+For fft-analyser of the tracks try to install this plugin suite:
+```
+https://calf-studio-gear.org/
+```
