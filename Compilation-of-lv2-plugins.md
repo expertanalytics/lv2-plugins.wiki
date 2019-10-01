@@ -71,3 +71,22 @@ export LV2_PATH=/usr/lib/lv2:/usr/local/lib/lv2
 Now the plugin should be available in Ardour
 if not uncheck hidden
 
+# Build and install using CMake
+## Prerequisites:
+Have pkg_config and lv2 installed on your computer.
+## Building:
+From the project root directory:
+```shell
+mkdir build
+cd build
+```
+Then configure, build and install by running
+```shell
+cmake ..
+make 
+make install
+```
+The plugins are the installed where your LV2_PATH variable points to.
+If LV2_PATH is not defined, it defaults to /usr/local/lib/lv2.
+
+
