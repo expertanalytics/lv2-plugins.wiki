@@ -86,7 +86,12 @@ cmake ..
 make 
 make install
 ```
-The plugins are the installed where your LV2_PATH variable points to.
-If LV2_PATH is not defined, it defaults to /usr/local/lib/lv2.
+The plugins are the installed where your LV2_INSTALL_DIR variable points to.
+If LV2_INSTALL_DIR is not defined, it defaults to /usr/local/lib/lv2.
+You can also pass it to cmake using the command
+```shell
+cmake -DLV2_INSTALL_DIR=<path/you/want> ..
+```
+replacing the previous cmake command.
 
 
