@@ -16,60 +16,12 @@ apt install lv2core lv2-dev
 
 Installation of lv2core is the same as for Linux.
 
-When building and installing your own LV2 plugins using waflib you need pkg-config installed. Run
+When building and installing your own LV2 plugins and you need pkg-config installed. Run
 ```
 brew update
 brew install pkg-config
 ```
 
-In addition, when building your own LV2-plugins, 
-many hosts look for plugins in the standard folder "Library/Audio/Plug-Ins/LV2". 
-To make waflib install your plugin in that location,
-set the environment variable "LV2_PATH".
-So either in the command line or in your ~/.bash_profile file:
-```
-export LV2_PATH="/Library/Audio/Plug-Ins/LV2"
-```
-**Note:** This requires installing with sudo rights, so you need to run
-```
-sudo python waf
-```
-after configuring.
-
-# configure waf
-```
-python waf configure
-```
-
-# build plugin 
-cd into the plugin folder
-```
-cd simple_delay
-```
-
-trigger the build
-```
-python waf
-```
-
-# Installation
-
-## on linux 
-LV2-plugins are folders/directories. They need to be installed in either /usr/lib/lv2, /usr/local/lib/lv2
-```
-sudo cp -r build/simple_delay.lv2/ /usr/local/lib/lv2
-```
-
-# Check LV2_PATH
-```
-echo $LV2_PATH
-```
-if not set make sure to set it to at least
-```
-export LV2_PATH=/usr/lib/lv2:/usr/local/lib/lv2
-```
-Now the plugin should be available in Ardour
-if not uncheck hidden
 
 # Build and install using CMake
 ## Prerequisites:
@@ -87,11 +39,37 @@ make
 make install
 ```
 The plugins are the installed where your LV2_INSTALL_DIR variable points to.
-If LV2_INSTALL_DIR is not defined, it defaults to /usr/local/lib/lv2.
+If LV2_INSTALL_DIR is not defined, it defaults to a new folder `plugins` in the build directory: `plugins/plugin_name.lv2`.
+
 You can also pass it to cmake using the command
 ```shell
 cmake -DLV2_INSTALL_DIR=<path/you/want> ..
 ```
 replacing the previous cmake command.
 
+## Default install locations for plugins 
 
+All plugins found in folders defined by LV2_PATH should be found by LV2 plugin hosts.
+```
+echo $LV2_PATH
+```
+### Linux
+The standard place to install plugins on Linux is `/usr/local/lib/lv2` or `/usr/lib/lv2`.
+If the `$LV2_PATH` is not set make sure to set it to at least:
+```
+export LV2_PATH=/usr/lib/lv2:/usr/local/lib/lv2
+```
+Now the plugin should be available in Ardour, if not uncheck hidden checkbox in plugin search.
+
+Installing without `-DLV2_INSTALL_DIR=/usr/local/lib/lv2` run:
+```
+sudo cp -r build/plugins/simple_delay.lv2 /usr/local/lib/lv2
+```
+or define it in the build process, see above.
+
+###
+The standard path to plugins on mac are:
+```
+
+```
+Set the `$LV2_PATH` and the `$LV2_INSTALL_DIR` accordingly, see above.
